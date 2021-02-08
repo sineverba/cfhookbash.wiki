@@ -37,5 +37,5 @@ If you launch docker with stage url, removing it LE blocks you, requesting to re
 Every monday, at 4AM
 
 ```shell
-0 4 * * 1 docker run --rm -v /home/<USER>/cfhookbash/data:/app/dehydrated sineverba/cfhookbash:latest >> /home/<USER>/cfhookbash-`date +\%Y-\%m-\%d-\%H-\%M-\%S`.log 2>&1
+0 4 * * 1 docker run --rm -v /home/<USER>/cfhookbash/data:/app/dehydrated sineverba/cfhookbash:latest >> /home/<USER>/cfhookbash/log-cron-`date +\%Y-\%m-\%d-\%H-\%M-\%S`.log 2>&1
 ```
