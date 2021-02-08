@@ -31,3 +31,11 @@ $ docker run -it --rm -v $(pwd)/data:/app/dehydrated -e FORCE_RENEW=TRUE --name 
 ## Migrating from stage version of Let's Encrypt to live version
 
 If you launch docker with stage url, removing it LE blocks you, requesting to re-register. Simply delete the `data/accounts` folder and relaunch (2 times) the docker.
+
+## Crontab usage
+
+Every monday, at 4AM
+
+```shell
+0 4 * * 1 docker run --rm -v /home/<USER>/cfhookbash/data:/app/dehydrated sineverba/cfhookbash:latest >> /home/<USER>/cfhookbash-`date +\%Y-\%m-\%d-\%H-\%M-\%S`.log 2>&1
+```
