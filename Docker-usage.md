@@ -1,21 +1,21 @@
-## Pull from Docker Hub
+Pull from Docker Hub
 
 ```shell
 $ docker pull sineverba/cfhookbash:latest
 ```
 
-## Make a first run, it will auto-register and will create the correct directories and files:
+Make a first run, it will auto-register and will create the correct directories and files:
 
 ```shell
 $ docker run -it --rm -v $(pwd)/data:/app/dehydrated --name cfhookbash sineverba/cfhookbash:latest
 ```
-## Edit necessary files
+Edit necessary files
 
 + `data/config`
 + `data/config.sh`
 + `data/domains.txt`
 
-## Rerun it:
+Rerun it:
 
 ```shell
 $ docker run -it --rm -v $(pwd)/data:/app/dehydrated --name cfhookbash sineverba/cfhookbash:latest
