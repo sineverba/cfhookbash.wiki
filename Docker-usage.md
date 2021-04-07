@@ -9,7 +9,7 @@ Make a first run, it will auto-register and will create the correct directories 
 ```shell
 $ docker run -it --rm -v $(pwd)/data:/app/dehydrated --name cfhookbash sineverba/cfhookbash:latest
 ```
-Edit necessary files
+Edit required files
 
 + `data/config`
 + `data/config.sh`
