@@ -34,8 +34,10 @@ If you launch docker with stage url, removing it LE blocks you, requesting to re
 
 ## Crontab usage
 
-Every monday, at 4AM
+`$ sudo crontab -e`
+
+Every monday, at 01:12
 
 ```shell
-0 4 * * 1 docker run --rm -v /home/<USER>/cfhookbash/data:/app/dehydrated sineverba/cfhookbash:latest >> /home/<USER>/cfhookbash/log-cron-`date +\%Y-\%m-\%d-\%H-\%M-\%S`.log 2>&1
+12 1 * * 1 docker run --rm -v /home/sineverba/cfhookbash/data:/app/dehydrated sineverba/cfhookbash:latest >> /home/sineverba/cfhookbash-log-cron-`date +\%Y-\%m-\%d-\%H-\%M-\%S`.log 2>&1
 ```
