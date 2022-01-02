@@ -1,7 +1,7 @@
-Pull from Docker Hub
+Pull from Docker Hub (you really don't need to use __latest__ but you must use a specific version. This is the better method to work with Docker image)
 
 ```shell
-$ docker pull sineverba/cfhookbash:latest
+$ docker pull sineverba/cfhookbash
 ```
 
 Make a first run, it will auto-register and will create the correct directories and files:
