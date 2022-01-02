@@ -41,3 +41,13 @@ Every monday, at 01:12
 ```shell
 12 1 * * 1 docker run --rm -v /home/sineverba/cfhookbash/data:/app/dehydrated sineverba/cfhookbash:latest >> /home/sineverba/cfhookbash-log-cron-`date +\%Y-\%m-\%d-\%H-\%M-\%S`.log 2>&1
 ```
+
+## Issue with Raspberry and Alpine version
+
+If you have issues with Alpine version on Raspberry, try this:
+
+```shell
+$ wget https://ftp.debian.org/debian/pool/main/libs/libseccomp/libseccomp2_2.5.1-1_armhf.deb
+$ sudo dpkg -i libseccomp2_2.5.1-1_armhf.deb
+$ rm libseccomp2_2.5.1-1_armhf.deb
+```
